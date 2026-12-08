@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: dream-house
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CF_ACCOUNT_ID
+        sync: false
+      - key: CF_API_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FEEDBACK_URL
+        sync: false

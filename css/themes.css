@@ -1,0 +1,6 @@
+:root,[data-theme=light]{--bg:#FAFAF8;--bg2:#F0F0ED;--card:#fff;--tx:#222421;--tx2:#5f625d;--ac:#6f7b64;--onac:#fff;--bd:#dcdcd6;--sh:0 2px 10px rgba(0,0,0,.06);--focus:#2c5aa0;--warn:#8a3b2a;--onwarn:#fff}
+[data-theme=dark]{--bg:#171918;--bg2:#252926;--card:#252926;--tx:#f2f3f0;--tx2:#b3b7b0;--ac:#89947E;--onac:#101210;--bd:#3a3f3b;--sh:none;--focus:#9cc3ff;--warn:#e0a458;--onwarn:#171918}
+/* Color-blind friendly: blue / orange / navy / neutrals; status also uses icons */
+[data-theme=cb]{--bg:#FFFFFF;--bg2:#EAF0F7;--card:#F7F9FC;--tx:#0B1B33;--tx2:#34455f;--ac:#0B3C7A;--onac:#fff;--bd:#8fa3bf;--sh:0 0 0 1px #8fa3bf;--focus:#C75B00;--warn:#C75B00;--onwarn:#000}
+body.hc{--tx:#000;--tx2:#000;--bd:#000}
+body.hc[data-hc=dark]{--tx:#fff;--tx2:#fff;--bd:#fff}
